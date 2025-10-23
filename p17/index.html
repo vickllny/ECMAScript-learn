@@ -8,9 +8,23 @@
 
     <script>
         let map = new Map();
-        map.put("str", "key是string类型的值")
+        map.set("str", "key是string类型的值")
         const str = map.get("str")
 
         console.log(str)
+
+        class Point {
+            constructor(x, y){
+                this.x = x;
+                this.y = y;
+            }
+
+            toString(){
+                return `(${this.x}, ${this.y})`
+            }
+        }
+
+        const point = new Point(1, 10);
+        console.log(point.toString())
     </script>
 </html>
